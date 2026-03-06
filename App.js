@@ -1,20 +1,16 @@
-import { StatusBar } from 'expo-status-bar';
-import { StyleSheet, Text, View } from 'react-native';
+import React from 'react';
+import {View, Text} from 'react-native';
 
-export default function App() {
-  return (
-    <View style={styles.container}>
-      <Text>Open up App.js to start working on your app!</Text>
-      <StatusBar style="auto" />
-    </View>
+function App() {
+  return(
+<View style={{flex: 1, flexDirection: 'row', padding: 40, backgroundColor: 'grey', justifyContent: 'center'}}>
+<View style={{height: 60, width: 50, backgroundColor: 'purple'}}>
+</View>
+<View style={{height: 60, width: 50, backgroundColor: 'red'}}>
+</View>
+<View style={{height: 60, width: 50, backgroundColor: 'darkgreen'}}>
+</View>
+</View>
   );
 }
-
-const styles = StyleSheet.create({
-  container: {
-    flex: 1,
-    backgroundColor: '#fff',
-    alignItems: 'center',
-    justifyContent: 'center',
-  },
-});
+export default App;
